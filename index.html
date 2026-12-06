@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Scoreva — Offline Sheet Music &amp; Concert Piano Support</title>
+  <style>
+    :root {
+      --bg: #FAF8F5;
+      --surface: #FFFFFF;
+      --text: #1A1816;
+      --muted: #6E6A63;
+      --accent: #B8860B;
+      --accent-soft: rgba(184, 134, 11, 0.10);
+      --border: rgba(26, 24, 22, 0.09);
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0B0B0D;
+        --surface: #17161B;
+        --text: #F5F2EB;
+        --muted: #9E9990;
+        --accent: #D4A742;
+        --accent-soft: rgba(212, 167, 66, 0.14);
+        --border: rgba(255, 255, 255, 0.09);
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 40px 20px 72px;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", sans-serif;
+      line-height: 1.65;
+    }
+    main {
+      max-width: 720px;
+      margin: 0 auto;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 22px;
+      padding: 36px 28px;
+    }
+    .brand {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.10em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 10px;
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-family: Georgia, "New York", serif;
+      font-size: 32px;
+      letter-spacing: -0.02em;
+    }
+    .subtitle { color: var(--muted); font-size: 16px; margin-bottom: 28px; }
+    .faq { border-top: 1px solid var(--border); padding-top: 16px; margin-top: 16px; }
+    .faq h3 { margin: 0 0 6px; font-size: 16px; }
+    .faq p { margin: 0; color: var(--muted); font-size: 15px; }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 28px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border);
+    }
+    .pill {
+      display: inline-block;
+      padding: 10px 16px;
+      border-radius: 999px;
+      font-size: 14px;
+      font-weight: 600;
+      border: 1px solid var(--border);
+      color: var(--text);
+      text-decoration: none;
+    }
+    .pill.primary {
+      background: var(--accent);
+      color: #FFFFFF;
+      border-color: transparent;
+    }
+    footer {
+      max-width: 720px;
+      margin: 22px auto 0;
+      text-align: center;
+      font-size: 13px;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="brand">Scoreva for iPhone &amp; iPad</div>
+    <h1>Support &amp; FAQ</h1>
+    <p class="subtitle">100% offline AI piano sheet music reader, Lossless Steinway concert grand player, and dual-view practice studio.</p>
+
+    <div class="faq">
+      <h3>Does Scoreva upload my PDF scores or photos to any server?</h3>
+      <p>No. All optical music recognition (OMR), staff detection, vector engraving, and Lossless Steinway piano synthesis run 100% offline on your iPhone or iPad Apple Neural Engine. Your sheet music never leaves your device.</p>
+    </div>
+
+    <div class="faq">
+      <h3>What file formats can I import?</h3>
+      <p>You can import multi-page PDF sheet music, high-resolution images from your Photos library, and standard <code>.musicxml</code> / <code>.xml</code> scores from the Files app or via "Open in Scoreva" from AirDrop, Mail, or messaging apps. Scoreva never requests camera access.</p>
+    </div>
+
+    <div class="faq">
+      <h3>Can I fix a recognized note or practice hands separately?</h3>
+      <p>Yes. Switch to <strong>Digital Score</strong> and tap any note to transpose it up/down by semitone or delete a false mark, with 20-step Undo. Use <strong>RH / LH</strong> toggles, custom <strong>40–220 BPM</strong> tempo, <strong>1-Bar Count-In</strong>, <strong>&plusmn;12 Transpose</strong>, <strong>A–B Bar Loop</strong>, and the live illuminated keyboard to practice at your own pace.</p>
+    </div>
+
+    <div class="faq">
+      <h3>How do I restore my Scoreva Pro purchase or manage my subscription?</h3>
+      <p>Open <strong>Settings</strong> inside Scoreva and tap <strong>Restore Purchases</strong> or <strong>Manage Subscription</strong>. Subscriptions are billed through your Apple ID and can be canceled anytime in iOS Settings.</p>
+    </div>
+
+    <div class="faq">
+      <h3>Do Bluetooth page-turn pedals and AirPods controls work?</h3>
+      <p>Yes. Hardware keyboards and Bluetooth pedals support Space (Play/Pause), Arrow keys (Previous/Next Measure), R (Rewind), and M (Metronome). Lock-screen and AirPods play/pause controls are also supported.</p>
+    </div>
+
+    <div class="links">
+      <a class="pill primary" href="https://github.com/aceilhamjanhhh-ux/scoreva-support/issues">Contact Support</a>
+      <a class="pill" href="./privacy.html">Privacy Policy</a>
+      <a class="pill" href="./terms.html">Terms of Use</a>
+    </div>
+  </main>
+
+  <footer>
+    &copy; 2026 Scoreva &nbsp;&middot;&nbsp;
+    <a href="./privacy.html">Privacy Policy</a> &nbsp;&middot;&nbsp;
+    <a href="./terms.html">Terms of Use</a>
+  </footer>
+</body>
+</html>
